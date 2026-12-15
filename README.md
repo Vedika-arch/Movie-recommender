@@ -5,7 +5,7 @@ A movie recommendation system that suggests what to watch next based on movies y
 **Live demo:** https://movie-recommender-8m3sjhw6hj5qrrxzi3afj2.streamlit.app/
 
 
-<!-- ![App screenshot](docs/screenshot.png) -->
+[App screenshot](docs.png.png)
 
 ## How it works
 
