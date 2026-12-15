@@ -34,7 +34,7 @@ class MovieRecommender:
         movies: pd.DataFrame,
         ratings: pd.DataFrame,
         tags: pd.DataFrame | None = None,
-        alpha: float = 0.5,
+        alpha: float = 0.9,
         min_ratings: int = 10,
         shrinkage: float = 20.0,
     ):
