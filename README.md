@@ -25,7 +25,12 @@ Design choices:
 
 Leave-one-out **Hit Rate@10**: hide each user's last liked movie, feed in the 5 liked before it, and check whether the hidden one appears in the top 10. The hidden rating is removed from training (no leakage).
 
-| Model | Hit Rate@10 |
+| Model            | Hit Rate@10 |
+Model	           | Hit Rate@10
+Collaborative-only   	9.9%
+Hybrid (alpha = 0.5)	6.9%
+Popularity baseline  	6.1%
+Content-only	        2.5%
 |---|---|
 | _fill in from `python -m recommender.evaluate`_ | |
 
