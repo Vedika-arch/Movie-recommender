@@ -2,7 +2,8 @@
 
 A movie recommendation system that suggests what to watch next based on movies you've already seen. It blends **content-based filtering** (TF-IDF on genres and tags) with **item-based collaborative filtering** (mean-centred user ratings), served through an interactive **Streamlit** app.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://movie-recommender-8m3sjhw6hj5qrrxzi3afj2.streamlit.app/
+
 
 <!-- ![App screenshot](docs/screenshot.png) -->
 
